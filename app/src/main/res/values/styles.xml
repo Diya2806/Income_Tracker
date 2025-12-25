@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="LoginForm" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+    <style name="Spinner" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="color">#000000</item>
+    </style>
+    <style name="Spinner1" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="color">#000000</item>
+    </style>
+</resources>

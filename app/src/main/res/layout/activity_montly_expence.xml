@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Montly_expence">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:orientation="horizontal"
+        android:background="@color/skyblue">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="80dp"
+            android:text="Expense Tracker"
+            android:layout_gravity="center"
+            android:paddingTop="25dp"
+
+            android:textSize="22dp"
+            android:paddingLeft="10px"
+            android:fontFamily="sans-serif-black"
+            android:textStyle="italic"
+            android:textColor="@color/black" />
+        <ImageView
+
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:background="@drawable/account_logo"
+            android:layout_marginLeft="120dp"
+            android:layout_marginTop="15dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Monthly Income"
+            android:layout_gravity="center"
+            android:textSize="20dp"
+            android:textAlignment="center"
+            android:layout_marginTop="20dp" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp"
+            >
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Income"
+                android:layout_marginLeft="30dp"
+                android:id="@+id/Income_mo_btn"
+                android:background="@drawable/btncolor"
+                />
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="110dp"
+                android:background="@drawable/btncolor"
+                android:id="@+id/Expence_mo_btn"
+                android:text="Expence"/>
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal"
+            >
+            <TextView
+                android:layout_width="200dp"
+                android:layout_height="match_parent"
+                android:text="Total Amount"
+                android:paddingLeft="20dp"
+                android:textColor="@color/black"
+                />
+            <TextView
+                android:layout_width="200dp"
+                android:layout_height="match_parent"
+                android:text=""
+                android:textAlignment="center"
+                android:textColor="@color/black"
+                android:id="@+id/Monthly_total_amount"
+                />
+
+        </LinearLayout>
+
+        <ListView
+            android:layout_width="match_parent"
+            android:layout_marginTop="10dp"
+            android:layout_height="match_parent"
+            android:id="@+id/monthly_list">
+        </ListView>
+
+
+    </LinearLayout>
+
+</LinearLayout>
